@@ -9,6 +9,10 @@ html {
   scroll-padding-top: 6rem;
 }
 
+#main-content {
+  overflow: clip;
+}
+
 body {
   min-width: 320px;
   margin: 0;
