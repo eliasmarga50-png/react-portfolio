@@ -204,6 +204,26 @@
   font-size: 0.85rem;
 }
 
+.skills-section {
+  border-top: 1px solid rgb(255 255 255 / 5%);
+  background: #131714;
+}
+
+.section-heading--compact {
+  max-width: 48rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.skills-grid .skill-card:nth-child(4),
+.skills-grid .skill-card:nth-child(5) {
+  grid-column: span 1;
+}
+
 @media (max-width: 800px) {
   .hero-section {
     min-height: 0;
@@ -232,6 +252,10 @@
   .section-heading--split {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -271,5 +295,9 @@
 
   .profile-fact + .profile-fact {
     border-top: 1px solid var(--color-border);
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
   }
 }
