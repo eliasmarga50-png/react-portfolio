@@ -7,7 +7,7 @@ export default function PlannedProjects() {
       <div className="page-shell">
         <div className="section-heading section-heading--split">
           <div>
-            <p className="eyebrow">Up next · 12—13</p>
+            <p className="eyebrow">Up next</p>
             <h2 id="planned-heading">Ideas on the horizon.</h2>
           </div>
           <p className="section-summary">These projects are planned. They are not presented as completed or currently functional applications.</p>

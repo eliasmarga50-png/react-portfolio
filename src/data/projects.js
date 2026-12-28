@@ -1,6 +1,5 @@
 export const completedProjects = [
   {
-    number: '01',
     name: 'AI Education Platform',
     description: 'A learning application for programmers covering Flutter, web development, UI/UX design, machine learning, and Python.',
     technologies: ['Flutter', 'Dart', 'Node.js', 'Express.js'],
@@ -9,7 +8,6 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
   {
-    number: '02',
     name: 'Visit Ethiopia Places',
     description: 'A website that helps visitors discover tourist attractions and destinations across Ethiopia.',
     technologies: ['HTML5', 'CSS3'],
@@ -18,7 +16,6 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
   {
-    number: '03',
     name: 'Virtual Lab',
     description: 'A digital platform that simulates a physical laboratory environment.',
     technologies: ['Next.js', 'Node.js', 'Express.js', 'MongoDB', 'Postman', 'Git', 'GitHub'],
@@ -27,7 +24,6 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
   {
-    number: '04',
     name: 'Khat Platform',
     description: 'A Khat trading platform connecting farmer representatives, licensed exporters, and international buyers through independent trading workflows.',
     technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Postman', 'Git', 'GitHub'],
@@ -36,7 +32,6 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
   {
-    number: '05',
     name: 'Frontend DevConnect',
     description: 'A React frontend for DevConnect, a real-time developer community chat application featuring authentication, chat rooms, live messaging, online presence, file sharing, and code execution.',
     technologies: ['React', 'Git', 'GitHub'],
@@ -45,7 +40,6 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
   {
-    number: '06',
     name: 'Backend DevConnect',
     description: 'A production-oriented and scalable real-time chat application backend for developers.',
     technologies: ['Node.js', 'Express.js', 'Socket.IO', 'MongoDB', 'Git', 'GitHub'],
@@ -54,7 +48,6 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
   {
-    number: '07',
     name: 'Weather Dashboard',
     description: 'A responsive weather dashboard providing real-time weather information, five-day forecasts, location-based search, recent searches, temperature conversion, and AI-powered services.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Google APIs', 'Git', 'GitHub'],
@@ -63,7 +56,6 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
   {
-    number: '08',
     name: 'Student Information Management System',
     description: 'A responsive Student Information Management System for managing students, courses, registrations, attendance, academic results, fees, library records, and certification.',
     technologies: ['HTML', 'CSS', 'Vanilla JavaScript', 'Git', 'GitHub'],
@@ -75,7 +67,6 @@ export const completedProjects = [
 
 export const buildingProjects = [
   {
-    number: '09',
     name: 'AI-Assisted E-commerce Platform',
     description: 'An online store connecting buyers and sellers with AI-assisted shopping functionality.',
     technologies: ['Python', 'Django', 'HTML', 'PostgreSQL'],
@@ -84,7 +75,6 @@ export const buildingProjects = [
     statusLabel: 'Currently building',
   },
   {
-    number: '10',
     name: 'AI Video Editor Interface',
     description: 'A Flutter mobile interface for video generation and automatic editing workflows.',
     technologies: ['Flutter', 'Dart'],
@@ -93,7 +83,6 @@ export const buildingProjects = [
     statusLabel: 'Currently building',
   },
   {
-    number: '11',
     name: 'Video Editor Backend',
     description: 'A Node.js backend supporting video generation and editing functionality for the video editor application.',
     technologies: ['Node.js', 'Express.js', 'PostgreSQL'],
@@ -105,7 +94,6 @@ export const buildingProjects = [
 
 export const plannedProjects = [
   {
-    number: '12',
     name: 'Online Complaint System for Students',
     description: 'A web platform where university students can submit academic and campus complaints to the university committee.',
     technologies: ['Python', 'Django', 'HTML', 'SQLite'],
@@ -114,7 +102,6 @@ export const plannedProjects = [
     statusLabel: 'Planned',
   },
   {
-    number: '13',
     name: 'Iqub Platform',
     description: 'A platform intended to automate traditional Iqub systems and make payments easier.',
     technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Postman', 'Git', 'GitHub'],

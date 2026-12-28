@@ -7,7 +7,7 @@ export default function CurrentlyBuilding() {
       <div className="page-shell">
         <div className="section-heading section-heading--split">
           <div>
-            <p className="eyebrow">In progress · 09—11</p>
+            <p className="eyebrow">In progress</p>
             <h2 id="building-heading">On the workbench.</h2>
           </div>
           <p className="section-summary">Projects currently in development, with their status and technologies documented in the portfolio.</p>

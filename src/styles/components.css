@@ -141,6 +141,13 @@
   display: flex;
   min-height: 24rem;
   flex-direction: column;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-accent);
+  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 22%);
 }
 
 .project-card__topline {
@@ -177,7 +184,6 @@
   color: #c2c9c0;
 }
 
-.project-card__number,
 .eyebrow {
   color: #788078;
   font-size: 0.75rem;

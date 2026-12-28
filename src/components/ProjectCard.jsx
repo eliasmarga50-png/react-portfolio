@@ -5,7 +5,6 @@ export default function ProjectCard({ project }) {
         <span className={`status-tag status-tag--${project.status}`}>
           {project.statusLabel}
         </span>
-        <span className="project-card__number">{project.number}</span>
       </div>
       <h3>{project.name}</h3>
       <p className="project-card__description">{project.description}</p>
