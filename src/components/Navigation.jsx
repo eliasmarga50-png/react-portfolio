@@ -5,7 +5,7 @@ const navigationItems = [
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Building', href: '#building' },
+  { label: 'Currently building', href: '#building' },
   { label: 'Contact', href: '#contact' },
 ]
 

@@ -241,6 +241,19 @@
   gap: 1rem;
 }
 
+.building-section {
+  border-top: 1px solid rgb(255 255 255 / 5%);
+  background: #131714;
+}
+
+.planned-section {
+  border-top: 1px solid rgb(255 255 255 / 5%);
+}
+
+.projects-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 @media (max-width: 800px) {
   .hero-section {
     min-height: 0;
@@ -276,6 +289,10 @@
   }
 
   .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid--three {
     grid-template-columns: 1fr;
   }
 }

@@ -4,6 +4,8 @@ import About from './sections/About.jsx'
 import Hero from './sections/Hero.jsx'
 import Skills from './sections/Skills.jsx'
 import Projects from './sections/Projects.jsx'
+import CurrentlyBuilding from './sections/CurrentlyBuilding.jsx'
+import PlannedProjects from './sections/PlannedProjects.jsx'
 
 export default function App() {
   return (
@@ -14,6 +16,8 @@ export default function App() {
         <About />
         <Skills />
         <Projects />
+        <CurrentlyBuilding />
+        <PlannedProjects />
       </main>
       <SiteFooter />
     </>

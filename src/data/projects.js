@@ -72,3 +72,56 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
 ]
+
+export const buildingProjects = [
+  {
+    number: '09',
+    name: 'AI-Assisted E-commerce Platform',
+    description: 'An online store connecting buyers and sellers with AI-assisted shopping functionality.',
+    technologies: ['Python', 'Django', 'HTML', 'PostgreSQL'],
+    repository: 'https://github.com/eliasmarga50-png/AI_Integrated_Ecommerce_Platform',
+    status: 'building',
+    statusLabel: 'Currently building',
+  },
+  {
+    number: '10',
+    name: 'AI Video Editor Interface',
+    description: 'A Flutter mobile interface for video generation and automatic editing workflows.',
+    technologies: ['Flutter', 'Dart'],
+    repository: 'https://github.com/eliasmarga50-png/video_editor_interface',
+    status: 'building',
+    statusLabel: 'Currently building',
+  },
+  {
+    number: '11',
+    name: 'Video Editor Backend',
+    description: 'A Node.js backend supporting video generation and editing functionality for the video editor application.',
+    technologies: ['Node.js', 'Express.js', 'PostgreSQL'],
+    repository: 'https://github.com/eliasmarga50-png/video_editor_interface_backend',
+    status: 'building',
+    statusLabel: 'Currently building',
+  },
+]
+
+export const plannedProjects = [
+  {
+    number: '12',
+    name: 'Online Complaint System for Students',
+    description: 'A web platform where university students can submit academic and campus complaints to the university committee.',
+    technologies: ['Python', 'Django', 'HTML', 'SQLite'],
+    repository: 'https://github.com/eliasmarga50-png/Online_Compliant_For_Students',
+    status: 'planned',
+    statusLabel: 'Planned',
+  },
+  {
+    number: '13',
+    name: 'Iqub Platform',
+    description: 'A platform intended to automate traditional Iqub systems and make payments easier.',
+    technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Postman', 'Git', 'GitHub'],
+    repository: 'https://github.com/eliasmarga50-png/pro',
+    status: 'planned',
+    statusLabel: 'Planned',
+  },
+]
+
+export const allProjects = [...completedProjects, ...buildingProjects, ...plannedProjects]
