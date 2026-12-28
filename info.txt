@@ -1,7 +1,7 @@
 
 
-URL LINK:    https://eliasmarga50-png.github.io/portfolio/
+URL LINK:    https://eliasmarga50-png.github.io/react-portfolio/
 
 
-GITHUB LINK OF THE PROJECT:   https://github.com/eliasmarga50-png/portfolio
+GITHUB LINK OF THE PROJECT:   https://github.com/eliasmarga50-png/react-portfolio
 
