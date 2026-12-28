@@ -10,6 +10,7 @@ export const personalInfo = {
   socialLinks: [
     { label: 'GitHub', href: 'https://github.com/eliasmarga50-png', external: true },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/elias-marga-3a1b0b1b6', external: true },
+    { label: 'X', href: 'https://x.com/EliasMarga9054', external: true },
     { label: 'Telegram', href: 'https://t.me/eliasmarga50_png', external: true },
   ],
   profileImage: '/images/profile1.jpg',
