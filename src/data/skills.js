@@ -5,7 +5,7 @@ export const skillGroups = [
   },
   {
     category: 'Backend development',
-    skills: ['Python', 'Django', 'Node.js', 'Express.js', 'REST APIs'],
+    skills: ['Python', 'Django', 'Django Rest Framework', 'Node.js', 'Express.js', 'REST APIs'],
   },
   {
     category: 'Mobile development',
@@ -13,10 +13,10 @@ export const skillGroups = [
   },
   {
     category: 'Databases',
-    skills: ['SQLite', 'PostgreSQL'],
+    skills: ['SQLite', 'PostgreSQL', 'MongoDB'],
   },
   {
     category: 'Tools',
-    skills: ['Git', 'GitHub', 'VS Code', 'Postman', 'Termux'],
+    skills: ['Git', 'GitHub', 'VS Code', 'Postman', 'Termux', 'Android Studio'],
   },
 ]
