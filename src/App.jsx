@@ -6,6 +6,7 @@ import Skills from './sections/Skills.jsx'
 import Projects from './sections/Projects.jsx'
 import CurrentlyBuilding from './sections/CurrentlyBuilding.jsx'
 import PlannedProjects from './sections/PlannedProjects.jsx'
+import Contact from './sections/Contact.jsx'
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
         <Projects />
         <CurrentlyBuilding />
         <PlannedProjects />
+        <Contact />
       </main>
       <SiteFooter />
     </>
