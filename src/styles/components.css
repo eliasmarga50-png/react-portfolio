@@ -135,19 +135,22 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card);
   background: linear-gradient(145deg, rgb(255 255 255 / 3%), transparent 60%), var(--color-surface);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
 .project-card {
   display: flex;
   min-height: 24rem;
   flex-direction: column;
-  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
-.project-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--color-accent);
-  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 22%);
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover,
+  .skill-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-accent);
+    box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 22%);
+  }
 }
 
 .project-card__topline {

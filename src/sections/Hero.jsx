@@ -8,8 +8,8 @@ export default function Hero() {
         <div className="hero-copy">
           <p className="eyebrow hero-eyebrow"></p>
           <h1 id="hero-heading">
-            Building useful<br />
-            <span>software that solves real problem.</span>
+            Building <br />
+            <span>softwares that solve real problems</span>
           </h1>
           <p className="hero-introduction">Hello, I’m {personalInfo.name}. {personalInfo.introduction}</p>
           <p className="hero-role">{personalInfo.role}</p>
