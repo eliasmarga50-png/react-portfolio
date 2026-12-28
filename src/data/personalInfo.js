@@ -13,6 +13,8 @@ export const personalInfo = {
     { label: 'X', href: 'https://x.com/EliasMarga9054', external: true },
     { label: 'Telegram', href: 'https://t.me/eliasmarga50_png', external: true },
   ],
-  profileImage: '/images/profile1.jpg',
-  cvDocument: '/documents/Elias-Marga-CV.pdf',
+  
+profileImage: `${import.meta.env.BASE_URL}images/profile1.jpg`,
+cvDocument: `${import.meta.env.BASE_URL}documents/Elias-Marga-CV.pdf`,
+
 }
