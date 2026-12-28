@@ -6,10 +6,10 @@ export default function Hero() {
     <section className="hero-section" id="home" aria-labelledby="hero-heading">
       <div className="page-shell hero-layout">
         <div className="hero-copy">
-          <p className="eyebrow hero-eyebrow">Developer portfolio · 2026</p>
+          <p className="eyebrow hero-eyebrow"></p>
           <h1 id="hero-heading">
             Building useful<br />
-            <span>digital things.</span>
+            <span>software that solves real problem.</span>
           </h1>
           <p className="hero-introduction">Hello, I’m {personalInfo.name}. {personalInfo.introduction}</p>
           <p className="hero-role">{personalInfo.role}</p>
@@ -25,8 +25,6 @@ export default function Hero() {
           <div className="hero-portrait-frame">
             <img className="hero-portrait" src={personalInfo.profileImage} alt="Portrait of Elias Marga" />
           </div>
-          <span className="portrait-caption">Based on ideas. Built with code.</span>
-          <span className="portrait-orbit" aria-hidden="true">EM</span>
         </div>
       </div>
       <a className="hero-scroll" href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>

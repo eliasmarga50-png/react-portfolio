@@ -2,7 +2,7 @@ import { personalInfo } from '../data/personalInfo.js'
 
 const profileFacts = [
   { value: '1+', label: 'Year of experience' },
-  { value: '6', label: 'Real-world projects' },
+  { value: '13', label: 'Real-world projects' },
   { value: 'Team', label: 'Collaboration' },
 ]
 
